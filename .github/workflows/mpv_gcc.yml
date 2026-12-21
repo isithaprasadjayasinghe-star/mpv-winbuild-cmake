@@ -150,7 +150,7 @@ jobs:
           rm -rf build_$BIT/mpv*
 
       - name: Cleaning rust toolchain directory
-        if: always()
+        if: false
         run: |
           ninja -C build_$BIT cargo-clean
 
